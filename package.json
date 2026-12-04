@@ -1,6 +1,6 @@
 {
   "name": "@w3-kit/registry",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "Chain, token, and ABI registry for web3 development",
   "type": "module",
   "main": "dist/index.js",
@@ -26,7 +26,8 @@
     "validate": "vitest run tests/validation",
     "lint": "eslint src/",
     "format:check": "prettier --check src/",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "npm run build && npm test"
   },
   "devDependencies": {
     "@w3-kit/config": "^0.2.0",
